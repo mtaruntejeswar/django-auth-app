@@ -1,0 +1,29 @@
+{% extends 'base.html' %} {% block title %} Register Page {% endblock %} 
+{% block body %}
+<div class="login-register-container">
+  <h1>Register</h1>
+
+  <form method="post">
+    {% csrf_token %}
+    <input type="text" name="username" id="username" placeholder="Username" />
+    <input type="email" name="email" id="email" placeholder="E - mail" />
+    <input
+      type="password"
+      name="password1"
+      id="password"
+      placeholder="Password"
+    />
+    <input
+      type="password"
+      name="password2"
+      id="password"
+      placeholder="Conform Password"
+    />
+    <button type="submit">Register</button>
+  </form>
+  
+  <div class="link">
+    Already have an account? <a href="{% url 'login' %}">Register</a>
+  </div>
+</div>
+{% endblock %}

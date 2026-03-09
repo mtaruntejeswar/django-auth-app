@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block body %}
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+
+</style>
+
+
+<div class="hero">
+
+<h1>Welcome to My Django Auth Project {{user.username}}</h1>
+
+<p>
+This project demonstrates a basic authentication system built using Django.
+It includes user registration, login, logout, and protected pages.
+</p>
+
+</div>
+
+
+<div class="container">
+
+<!-- About Card -->
+
+<div class="card">
+<h3>About Me</h3>
+
+<p>
+Hi, I'm <b>Tarun</b>. I'm learning Python and Django web development.
+This project is part of my journey to build real-world web applications.
+</p>
+
+</div>
+
+
+<!-- Technologies -->
+
+<div class="card">
+
+<h3>Technologies</h3>
+
+<ul class="tech-list">
+<li>Python</li>
+<li>Django</li>
+<li>HTML</li>
+<li>CSS</li>
+</ul>
+
+</div>
+
+
+<!-- Social Links -->
+
+<div class="card">
+
+<h3>Connect With Me</h3>
+
+<div class="social-icons">
+
+<a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+
+<a href="https://instagram.com/yourusername"><i class="fab fa-instagram"></i></a>
+
+<a href="https://linkedin.com/in/yourusername"><i class="fab fa-linkedin"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
